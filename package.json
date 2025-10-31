@@ -1,0 +1,13 @@
+{
+  "name": "ci-cd-github-actions",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Running tests...\" && exit 0",
+    "build": "echo \"Building project...\" && mkdir -p dist && echo '<h1>Build Complete</h1>' > dist/index.html"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
